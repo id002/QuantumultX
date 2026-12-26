@@ -1,0 +1,4 @@
+host, btrace.qq.com, reject
+host, soup.v.qq.com, reject
+host-suffix, up-hl.3g.qq.com, reject
+host-suffix, yun-hl.3g.qq.com, reject
