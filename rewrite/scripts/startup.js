@@ -1,3 +1,4 @@
+// Updated: 2026-12-27 00:45:11 +08:00
 let obj=JSON.parse($response.body);
 if (/^https?:\/\/api\.m\.jd\.com\/api\?functionId=delivery_show/.test($request.url)) {
     obj.data.materialList.startTime=3667476800000;
