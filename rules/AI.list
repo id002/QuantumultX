@@ -1,4 +1,4 @@
-# Updated: 2026-12-27 00:45:11 +08:00
+# Updated: 2026-12-27 15:33:16 +08:00
 host, robinfrontend-pa.googleapis.com, AI
 host, proactivebackend-pa.googleapis.com, AI
 host, geller-pa.googleapis.com, AI
@@ -8,6 +8,7 @@ host, alkalimakersuite-pa.clients6.google.com, AI
 host, aisandbox-pa.googleapis.com, AI
 host, waa-pa.googleapis.com, AI
 host, aida.googleapis.com, AI
+host, autopush-cloudcode-pa.googleapis.com, AI
 host-suffix, gemini.google.com, AI
 host-suffix, gemini.google, AI
 host-suffix, bard.google.com, AI
@@ -44,6 +45,7 @@ ip-cidr, 64.23.132.171/32, AI
 host-suffix, chatgpt.livekit.cloud, AI
 host-suffix, host.livekit.cloud, AI
 host-suffix, turn.livekit.cloud, AI
+host, challenges.cloudflare.com, AI
 host, openai-api.arkoselabs.com, AI
 host-suffix, client-api.arkoselabs.com, AI
 host, api.statsig.com, AI
