@@ -1,2 +1,30 @@
-// Updated: 2026-12-27 00:45:11 +08:00
-var puimCea1=JSON['\x70\x61\x72\x73\x65']($response['\x62\x6f\x64\x79']);if($request['\x75\x72\x6c']['\x69\x6e\x64\x65\x78\x4f\x66']('\x68\x6f\x74\x57\x6f\x72\x64\x73')!==-1){puimCea1['\x68\x6f\x74\x77\x6f\x72\x64\x73']={};puimCea1['\x74\x61\x62\x73']={};delete puimCea1['\x61\x62\x76\x65\x72']}if($request['\x75\x72\x6c']['\x69\x6e\x64\x65\x78\x4f\x66']('\x68\x6f\x74\x53\x65\x61\x72\x63\x68\x54\x65\x72\x6d\x73')!==-1){puimCea1['\x74\x6f\x70\x44\x61\x74\x61']['\x64\x61\x74\x61']={};puimCea1['\x64\x61\x74\x61']={}}$done({body:JSON['\x73\x74\x72\x69\x6e\x67\x69\x66\x79'](puimCea1)});
+// Updated: 2026-12-29 12:29:11 +08:00
+(function main() {
+  const url = (typeof $request !== "undefined" && $request && $request.url) || "";
+  const body = typeof $response !== "undefined" && $response && $response.body;
+  if (!body) {
+    $done({});
+    return;
+  }
+  try {
+    const obj = JSON.parse(body);
+    if (!obj || typeof obj !== "object") {
+      $done({});
+      return;
+    }
+    if (url.includes("hotWords")) {
+      obj.hotwords = {};
+      obj.tabs = {};
+      delete obj.abver;
+    }
+    if (url.includes("hotSearchTerms")) {
+      if (obj.topData && typeof obj.topData === "object") {
+        obj.topData.data = {};
+      }
+      obj.data = {};
+    }
+    $done({ body: JSON.stringify(obj) });
+  } catch (e) {
+    $done({});
+  }
+})();

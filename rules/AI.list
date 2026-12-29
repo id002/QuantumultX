@@ -1,4 +1,4 @@
-# Updated: 2026-12-27 15:33:16 +08:00
+# Updated: 2026-12-29 12:29:11 +08:00
 host, robinfrontend-pa.googleapis.com, AI
 host, proactivebackend-pa.googleapis.com, AI
 host, geller-pa.googleapis.com, AI
@@ -13,6 +13,7 @@ host-suffix, gemini.google.com, AI
 host-suffix, gemini.google, AI
 host-suffix, bard.google.com, AI
 host-suffix, aistudio.google.com, AI
+host-suffix, ai.google, AI
 host-suffix, ai.google.dev, AI
 host-suffix, makersuite.google.com, AI
 host-suffix, generativelanguage.googleapis.com, AI
@@ -109,6 +110,7 @@ host-suffix, suno.ai, AI
 host-suffix, suno.com, AI
 host-suffix, dify.ai, AI
 host-suffix, grazie.ai, AI
+host, copilot.github.com, AI
 host-suffix, copilot.microsoft.com, AI
 host-suffix, edgeservices.bing.com, AI
 host, sydney.bing.com, AI
