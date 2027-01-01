@@ -1,4 +1,4 @@
-// Updated: 2027-01-01 12:02:54 +08:00
+// Updated: 2027-01-01 15:04:58 +08:00
 (function main() {
   "use strict";
   function toAsciiBytes(str) {
@@ -139,12 +139,19 @@
   const TOGGLE_OVERRIDES = {
     iqad_splash_forbid_splash: 2,
     iqad_splash_background_launch_forbid_cold_splash: 2,
+    iqad_common_enable_clean_ad_cache: 2,
     iqad_splash_hot_splash_show_when_enter_foreground: 1,
     iqad_splash_background_launch_enter_fore_show_hot_splash: 1,
     iqad_splash_pb_request_force_quic: 1,
     iqad_splash_use_pb_quic_default_ip: 1,
+    iqad_splash_pb_quic_use_cached_ip: 1,
+    iqad_splash_use_pb_request: 1,
+    iqad_splash_pre_fetcher_in_advance: 1,
+    iqad_splash_use_new_pre_fetcher_plan: 1,
     iqad_splash_enable_quic_preconnect: 1,
     iqad_splash_enable_preload_splash_container_view: 1,
+    iqad_splash_enable_pre_set_splash_window_level: 1,
+    iqad_common_enable_splash_animation_high_perf: 1,
     lvip_pre_ad_promotion_enable: 1,
     kmm_forbid_pause_ad_in_vertical_stream: 2,
   };
@@ -155,8 +162,25 @@
     iqad_feed_enable_download_feed_ad: "0",
     iqad_video_preload_pre_ad_enable: "0",
     qad_pre_ad_open_opt_enable: "false",
+    iqad_splash_longterm_order_max_size_normal: "0",
+    iqad_splash_longterm_order_max_size_lower: "0",
+    iqad_splash_best_order_download: "0",
+    iqad_splash_enable_new_cache_resource: "0",
+    iqad_splash_local_logic_cold_reserve_time: "0",
+    iqad_splash_real_time_pull_cold_hold_time: "0",
+    iqad_splash_local_logic_hot_reserve_time: "0",
+    iqad_splash_real_time_pull_hot_hold_time: "0",
     iqad_splash_cold_launch_total_timeout_interval_ms: "1",
     iqad_splash_hot_launch_total_timeout_interval_ms: "1",
+    iqad_splash_quic_connect_timeout: "1",
+    iqad_splash_quic_total_timeout: "1",
+    iqad_splash_online_request_timeout_dynamic: "0",
+    iqad_splash_realtime_pull_timeout_dynamic: "0",
+    iqad_splash_enable_enter_foreground_close_splash: "1",
+    iqad_splash_enable_enter_background_close_splash: "1",
+    SplashAdMaxDisplayDuration: "0",
+    SplashMinDisplayDuration: "0",
+    SplashAllowClickDuration: "0",
     SplashMinDisplayNum: "0",
   };
   const M_VIPLOADING = toAsciiBytes("ad.viploading");
